@@ -1,0 +1,8 @@
+node_modules
+.next
+data/*.db*
+next-env.d.ts
+*.tsbuildinfo
+# real studio job, kept off GitHub
+samples/
+public/sample.pdf
